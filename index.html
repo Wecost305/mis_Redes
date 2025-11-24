@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Redes Sociales • Empresario</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Montserrat', sans-serif;}
 
     body{
         min-height:100vh;
@@ -89,19 +90,23 @@
         margin-bottom:12px;
     }
 
-    .subtitulo{
-        font-size:1.1rem;
-        font-style:italic;
-        color:#ffcc7a;
-        text-shadow:0 0 10px #ff9f4a;
-        margin-bottom:25px;
-    }
+.subtitulo{
+    font-size:1.3rem;
+    font-weight:700; /* Más negrita */
+    color:#ff3366; /* Rosa vibrante */
+    text-shadow:0 0 15px #ff0066, 0 0 25px #ff0066; /* Efecto neón */
+    margin-bottom:25px;
+    text-transform: uppercase; /* Todo en mayúsculas */
+    letter-spacing: 2px;
+}
 
-    p{
-        margin-bottom:25px;
-        color:#ddd; 
-        line-height:1.5;
-    }
+p{
+    margin-bottom:25px;
+    color:#ffeb3b; /* Amarillo brillante */
+    font-weight:600; /* Más negrita */
+    text-shadow:0 0 10px rgba(255,235,59,0.7); /* Efecto de brillo */
+    line-height:1.5;
+}
 
     .redes{
         display:grid;
@@ -119,11 +124,11 @@
         box-shadow:0 0 10px rgba(0,0,0,0.4);
     }
 
-    .card:hover{
-        transform:translateY(-6px);
-        background:rgba(255,255,255,0.18);
-        box-shadow:0 0 20px rgba(0,150,255,0.55);
-    }
+.card:hover{
+    transform:translateY(-6px) scale(1.05); /* Añadí escala */
+    background:rgba(255,255,255,0.25);
+    box-shadow:0 0 25px rgba(255,20,147,0.7); /* Rosa neón */
+}
 
     .card i{
         font-size:2.3rem;
@@ -135,12 +140,14 @@
         margin-top:5px;
     }
 
-    .footer{
-        margin-top:25px;
-        font-size:.9rem;
-        opacity:.8;
-        color:#ccc;
-    }
+.footer{
+    margin-top:25px;
+    font-size:.9rem;
+    opacity:.9;
+    color:#00ffff; /* Cian brillante */
+    text-shadow:0 0 10px #00ffff;
+    font-weight:600;
+}
 
     /* Media Queries para dispositivos móviles */
     @media (max-width: 768px) {
